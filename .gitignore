@@ -1,0 +1,4 @@
+.env
+/users.json
+app/auth/__pycache__/*
+app/__pycache__/*

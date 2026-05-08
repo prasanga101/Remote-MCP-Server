@@ -1,0 +1,4 @@
+Uvicorn
+requests
+FastMCP
+FastAPI
